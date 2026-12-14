@@ -2,7 +2,7 @@
 
 The website of the Association of Virtual Assistants, from 2019, live at https://associationofvas.github.io/.
 
-Its old address, associationofvas.com, has lapsed and now belongs to someone else, so link to the github.io address instead. Two things were taken off the page in December 2026 because what they used had gone: the Join Now buttons, which went to a ThriveCart membership page, and the contact form. The Blog link goes to Melissa Smith's blog, https://melissasmith.io/blog/.
+Its old address, associationofvas.com, has lapsed and now belongs to someone else, so link to the github.io address instead. Two things were taken off the page in December 2026 because what they used had gone: the Join Now buttons, which went to a ThriveCart membership page, and the contact form. The Blog link goes to the association's own blog, https://associationofvas.github.io/blog/. Until December 2026 it went to Melissa Smith's blog, https://melissasmith.io/blog/.
 
 ## How it's built
 
@@ -24,7 +24,7 @@ The rest of the association's site was in this organisation's other repositories
 
 | Repository | What it was |
 | --- | --- |
-| [blog](https://github.com/associationofvas/blog) | The blog: 73 posts from 2019, not published anywhere else |
+| [blog](https://github.com/associationofvas/blog) | The blog: 73 posts from 2019, live at https://associationofvas.github.io/blog/ |
 | [directory](https://github.com/associationofvas/directory) | The directory of virtual assistants |
 | [clients](https://github.com/associationofvas/clients) | Joining as a client, for businesses looking for a VA |
 | [training](https://github.com/associationofvas/training) | Paid training sessions |
